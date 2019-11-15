@@ -10,7 +10,7 @@ Create a branch:
 git checkout -b new_branch_name
 ```
 
-Merge changes from branch to `master`
+Merge changes on branch with `master`
 
  1: Change to master
 
@@ -18,3 +18,15 @@ Merge changes from branch to `master`
 ```
 git marge your_branch_name
 ```
+
+Get changes from `master`
+
+1: Change to your branch
+
+2:
+```
+git pull origin master
+```
+
+
+# Done!
