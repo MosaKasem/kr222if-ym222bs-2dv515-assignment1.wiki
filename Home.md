@@ -6,7 +6,7 @@ Welcome to the kr222if-ym222bs-2dv515-assignment1 wiki!
 #### Do things on Git
 
 Create a branch:
-  ```
+2:  ```
   git checkout -b new_branch_name
   ```
 
