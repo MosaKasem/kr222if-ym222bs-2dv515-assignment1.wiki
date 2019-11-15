@@ -11,6 +11,7 @@ git checkout -b new_branch_name
 ```
 
 Merge changes from branch to `master`
+
  1: Change to master
 
  2:
